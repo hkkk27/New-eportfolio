@@ -694,7 +694,6 @@ h3 { font-family: var(--display); font-stretch: 86%; font-weight: 700; font-size
 .js .marquee .logos .logo { opacity: .82; animation: none; }
 .marquee .logo { flex: none; width: clamp(170px, 18vw, 240px); border-bottom: 0; }
 .marquee .logo:hover { opacity: 1; }
-.logo--chandrarang { font-weight: 700; letter-spacing: .03em; }
 .logo--karta { font-weight: 800; }
 @keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
 
